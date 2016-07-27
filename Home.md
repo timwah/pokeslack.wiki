@@ -10,3 +10,4 @@ Roadmap:
 * Reduce search space to distances you're interested in so we don't waste time searching extra cells [#8](https://github.com/timwah/pokeslack/issues/8)
 * Get a slack notification on startup and login or API failures, if the worker should be restarted or quit unexpectedly
 * See if there's a way to get IV or skill information about spawned Pokemon
+* Change Pokemon site to a more informative one, like http://pokemongo.gamepress.gg/pokemon/149
