@@ -8,3 +8,4 @@ Roadmap:
 * Rich messages in Slack that include static Google map images, but make it optional so you don't need to sign up for a Google Map API key
 * Multi-language support for Pokemon names
 * Reduce search space to distances you're interested in so we don't waste time searching extra cells [#8](https://github.com/timwah/pokeslack/issues/8)
+* Get a slack notification on startup and login or API failures, if the worker should be restarted or quit unexpectedly
