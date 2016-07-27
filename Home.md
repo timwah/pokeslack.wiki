@@ -11,3 +11,4 @@ Roadmap:
 * Get a slack notification on startup and login or API failures, if the worker should be restarted or quit unexpectedly
 * See if there's a way to get IV or skill information about spawned Pokemon
 * Change Pokemon site to a more informative one, like http://pokemongo.gamepress.gg/pokemon/149
+* Add pokemojis, maybe can grab assets from PokemonGo-Map
