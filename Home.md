@@ -1,8 +1,10 @@
 Welcome to the pokeslack wiki!
 
 ## Roadmap
+
 ### Next
 * Abstract the Pokemon dispatcher and messenger service to easily plug in other services like Discord
+
 ### Future  
 * Configure RARITY_LIMIT as a tuple of rarities and distances, like [(1, 0.2), (2, 0.4), (3, 0.6),...], i.e. for more rare Pokemon you're willing to travel and get notified at longer distances
 * Rich messages in Slack that include static Google map images, but make it optional so you don't need to sign up for a Google Map API key
