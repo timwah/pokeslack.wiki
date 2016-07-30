@@ -16,6 +16,7 @@ Welcome to the pokeslack wiki!
 * See if there's a way to get IV or skill information about spawned Pokemon
 * Change Pokemon site to a more informative one, like http://pokemongo.gamepress.gg/pokemon/149 (would be nice if localized)
 * Add pokemojis, maybe can grab assets from PokemonGo-Map
+* Use outgoing Slack webhooks to allow some level of configuration, maybe starting with changing the location. 
 
 ### Added in v1.0.1
 * Add support for metric system, display in miles or meters configurable via DISTANCE_UNIT=km or mi
